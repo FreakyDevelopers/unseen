@@ -1,0 +1,26 @@
+plugins {
+  id 'com.android.library'
+  id 'expo-module-gradle-plugin'
+}
+
+group = 'com.freakydevs.unseen'
+version = '1.0.0'
+
+android {
+  namespace "com.freakydevs.unseen.engine"
+  defaultConfig {
+    versionCode 1
+    versionName '1.0.0'
+  }
+}
+
+dependencies {
+  implementation 'com.facebook.react:react-android'
+  implementation 'androidx.exifinterface:exifinterface:1.4.1'
+  // On-device models, bundled inside the app: no download, no network.
+  implementation 'com.google.mlkit:face-detection:16.1.7'
+  implementation 'com.google.mlkit:text-recognition:16.0.1'
+  implementation 'com.google.mlkit:text-recognition-devanagari:16.0.1'
+  implementation 'com.google.mlkit:barcode-scanning:17.3.0'
+  implementation 'com.google.android.gms:play-services-tasks:18.2.0'
+}

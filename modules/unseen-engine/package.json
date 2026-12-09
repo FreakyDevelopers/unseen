@@ -1,0 +1,6 @@
+{
+  "name": "unseen-engine",
+  "version": "1.0.0",
+  "main": "src/index.ts",
+  "license": "GPL-3.0-only"
+}

@@ -1,0 +1,23 @@
+node_modules/
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+/android
+/ios
+*.log
+build/
+
+# Signing secrets: never commit these
+*.jks
+*.keystore
+*.p12
+*.pem
+credentials.json
+credentials/
+keystore.properties
+.env*
+
+# Built apps are shared separately, never in the code
+*.apk
+*.aab
